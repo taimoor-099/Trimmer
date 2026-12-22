@@ -27,7 +27,8 @@ async function FaceAnalysis() {
     return (
       <main className="face-analysis-page">
         <p className="face-analysis-error" role="alert">
-          Signed in, but the profile service is unavailable.
+          Signed in, but the profile request failed:{" "}
+          {error instanceof Error ? error.message : "Unknown service error."}
         </p>
       </main>
     );
